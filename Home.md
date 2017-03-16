@@ -77,3 +77,11 @@ web设置
 执行
 
 `python index_worker.py`//sphinx索引
+
+爬一段时间就停止的问题修改mysql数据库配置文件添加经测试运行十多天未停止
+
+`wait_timeout=2880000
+ interactive_timeout = 2880000
+ max_allowed_packet = 512M`
+
+参考了大侠的文章https://www.ccer.me/2017/01/02/596
